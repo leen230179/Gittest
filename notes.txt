@@ -1,3 +1,1 @@
-This is added in feature branch.
-
-Text from conflict branch
+Resolved conflict successfully
